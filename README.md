@@ -12,8 +12,8 @@ Download these by hand into `data/raw/` (ignored by git):
 
 | Data | Put it in | Source |
 |---|---|---|
-| FPA-FOD wildfire records (GeoPackage, unzipped) | `data/raw/fpa_fod/` | USDA Forest Service, Short (2022), [RDS-2013-0009.6](https://doi.org/10.2737/RDS-2013-0009.6) |
-| USGS 3DEP 1 arc-second DEM tiles n39–n42 × w105–w106 | `data/raw/dem/` | [The National Map](https://apps.nationalmap.gov/downloader) |
+| FPA-FOD wildfire records (GeoPackage, unzipped) | `data/raw/fpa_fod/` | USDA Forest Service, [RDS-2013-0009.7](https://www.fs.usda.gov/rds/archive/catalog/RDS-2013-0009.7) |
+| USGS 3DEP 1 arc-second DEM tiles n39–n42 × w105–w106 | `data/raw/dem/` | [The National Map](https://apps.nationalmap.gov/downloader/) |
 
 gridMET weather is downloaded automatically by `data.ipynb`.
 
@@ -26,3 +26,11 @@ gridMET weather is downloaded automatically by `data.ipynb`.
 5. `evaluate.ipynb` *(coming)*
 
 Shared settings (region, years, variables, paths) are in `utils.py`.
+
+### Data Sources
+
+https://www.fs.usda.gov/rds/archive/catalog/RDS-2013-0009.7
+
+https://apps.nationalmap.gov/downloader/
+
+https://www.climatologylab.org/gridmet.html
