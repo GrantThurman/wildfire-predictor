@@ -1,0 +1,21 @@
+# Data
+numpy
+pandas
+xarray
+netCDF4
+rioxarray
+rasterio
+geopandas
+pyogrio
+pyarrow
+pygridmet
+
+# Modeling (later notebooks)
+scikit-learn
+lightgbm
+shap
+torch
+
+# Notebooks and plots
+jupyter
+matplotlib
