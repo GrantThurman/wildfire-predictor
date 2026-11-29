@@ -1,0 +1,40 @@
+# Data (too large for GitHub)
+data/
+*.nc
+*.tif
+*.tiff
+*.gpkg
+*.gdb/
+*.sqlite
+*.zip
+*.parquet
+*.npy
+*.npz
+
+# Models and outputs
+models/
+checkpoints/
+*.pt
+*.pth
+*.joblib
+*.pkl
+runs/
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
