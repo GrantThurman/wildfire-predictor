@@ -18,6 +18,8 @@ The notebooks were run in this order:
 4. **xgboost.ipynb** – This file contains the code to turn the processed data into a table of engineered features (7-day mean, max, min, and change of each weather variable, terrain, recent fires in the cell and its neighbors, weekend/holiday) and tune an XGBoost model with a randomized search. I also include SHAP feature importance, then save the best model (`best_fire_xgb.json`) and its test predictions for the comparison.
 5. **compare.ipynb** – This file loads both models' test predictions and compares them: ROC-AUC, PR-AUC, ROC and precision-recall curves, and a risk map for the day with the most fires.
 
+Validation results are found in each model's notebook, while the test results are found in the comparison notebook. 
+
 The data files (`data/`, `preds/`, saved models) are too large for GitHub and are not included. I downloaded the raw data from the sources below.
 
 ### Data Sources
