@@ -1,5 +1,13 @@
 # wildfire-predictor
 
+Predicting daily wildfire occurrence in the Colorado Front Range (38.30–41.21°N, 104.42–105.99°W) from 1992 to 2020. The area of interest is divided into a grid of roughly 4 km cells, and each model outputs the probability that a fire starts in each cell on a given day.
+
+The project compares two approaches on the same data:
+- **3D CNN:** learns directly from 7-day windows of gridded weather, terrain, recent fire, and calendar data.
+- **XGBoost:** uses engineered features built from the same 7-day windows.
+
+Fires happen on only about 0.26% of cell-days, so the models are scored with ROC-AUC and PR-AUC instead of accuracy.
+
 ## Files
 
 The notebooks were run in this order:
